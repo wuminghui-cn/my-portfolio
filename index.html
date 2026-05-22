@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="明辉的个人主页 — 深空蓝科技风格作品集" />
+  <title>明辉 · 个人主页</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero" id="top">
+    <nav class="nav">
+      <a href="#top" class="nav-logo">明辉</a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">关于我</a></li>
+        <li><a href="#skills">技能</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <p class="hero-greeting">你好，我是</p>
+      <h1 class="hero-name">明辉</h1>
+      <p class="hero-tagline">明辉在这里 — 用代码构建简洁而优雅的产品体验</p>
+      <a href="#about" class="hero-cta">了解更多</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">关于我</h2>
+        <div class="about-grid">
+          <p class="about-text">
+            我是明辉，一名热爱技术与设计的开发者，专注于 Web 前端与用户体验。
+            喜欢把复杂的问题拆解成清晰、可维护的解决方案，并在细节里追求品质。
+          </p>
+          <ul class="about-highlights">
+            <li>注重可读性与可维护的代码结构</li>
+            <li>熟悉响应式布局与现代 CSS</li>
+            <li>乐于学习新工具并持续迭代作品</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <h2 class="section-title">我的技能</h2>
+        <ul class="skills-list">
+          <li class="skill-card" data-skill="HTML">
+            <span class="skill-name">HTML</span>
+            <div class="skill-bar"><span class="skill-fill" style="--level: 90%"></span></div>
+          </li>
+          <li class="skill-card" data-skill="CSS">
+            <span class="skill-name">CSS</span>
+            <div class="skill-bar"><span class="skill-fill" style="--level: 88%"></span></div>
+          </li>
+          <li class="skill-card" data-skill="JavaScript">
+            <span class="skill-name">JavaScript</span>
+            <div class="skill-bar"><span class="skill-fill" style="--level: 85%"></span></div>
+          </li>
+          <li class="skill-card skill-card--learning" data-skill="AI 编程">
+            <span class="skill-name">AI 编程 <span class="skill-badge">学习中</span></span>
+            <div class="skill-bar"><span class="skill-fill" style="--level: 45%"></span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-inner">
+      <p class="footer-text">欢迎联系明辉，交流项目与合作</p>
+      <div class="footer-links">
+        <a href="https://github.com/wuminghui-cn" class="footer-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </a>
+        <a href="mailto:minghui.wu.cn@gmail.com" class="footer-link" aria-label="邮箱">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          邮箱
+        </a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> 明辉. 保留所有权利。</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
